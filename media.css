@@ -1,0 +1,61 @@
+@media screen and (max-width: 1000px){
+    .hero-sec {
+        height: auto;
+        padding-block: 60px;
+    }
+    div.hero-contain {
+        flex-direction: column;
+        height: auto;
+        gap: 80px;
+    }
+    div.hero-content {
+        width: 70%;
+        text-align: center;
+        align-items: center;
+    }
+    h1.hero-h1 {
+        font-size: 40px;
+    }
+    h2 , h3 , .sec-h3 {
+        font-size: 21px;
+    }
+    div.hero-content p {
+        font-size: 14px;
+    }
+    .btn2{
+        justify-content: center;
+    }
+    .hero-sec button {
+        width: 100%;
+    
+    }
+    div.hero-img {
+        width: 68%;
+        margin: auto;
+    }
+    .left-column,
+    .right-column {
+        width: 100%;
+    }
+}
+@media screen and (max-width: 700px) {
+    .btn2 {
+        flex-wrap: wrap;
+        gap: 10px; 
+    }
+    div.hero-content {
+        width: 100%;
+    }
+    .hero-sec button {
+        margin-right: 0;
+    }
+    div.hero-img {
+        width: 95%;
+        margin: auto;
+    }
+    .service-card ,.service-img {
+        min-height: 210px;
+        width: 210px;
+    }
+    
+}
